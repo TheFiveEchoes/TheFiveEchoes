@@ -12,6 +12,7 @@
 
 ### Checklist for Patch 0.5.1 - Prime Patching
 - [ ] Update sunflare textures and curves
+- [ ] Add own Scatterer caustics texture
 - [ ] Update ambient occlusion to be darker at night
 - [ ] Create City Lights for Verlod
 - [x] Update Parallax Terrain displacement values
@@ -19,6 +20,7 @@
 ---
 
 ### Checklist for Major Public Beta 2 (internal version 0.6.0 - Extraplanetary Exploration)
+- [ ] Adjust Verlod's atmosphere
 - [ ] Create biome maps for the following already implemented celestial objects:
     - [ ] Verlod
     - [x] Yaru
