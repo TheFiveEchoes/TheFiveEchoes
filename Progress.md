@@ -11,8 +11,8 @@
 ---
 
 ### Checklist for Patch 0.5.1 - Prime Patching
-- [ ] Update sunflare textures and curves
-- [ ] Add own Scatterer caustics texture
+- [x] Update sunflare textures and curves
+- [x] Add own Scatterer caustics texture
 - [ ] Update ambient occlusion to be darker at night
 - [ ] Create City Lights for Verlod
 - [x] Update Parallax Terrain displacement values
