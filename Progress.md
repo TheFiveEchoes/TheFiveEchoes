@@ -14,8 +14,10 @@
 - [x] Update sunflare textures and curves
 - [x] Add own Scatterer caustics texture
 - [ ] Update ambient occlusion to be darker at night
-- [ ] Create City Lights for Verlod
+- [x] Create City Lights for Verlod
 - [x] Update Parallax Terrain displacement values
+- [x] Add a simple custom TUFX profile (without HDR so that HullcamVDS works)
+- [x] Darken Verlod's ring
 
 ---
 
