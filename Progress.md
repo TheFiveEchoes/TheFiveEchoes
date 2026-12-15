@@ -13,7 +13,7 @@
 ### Checklist for Patch 0.5.1 - Prime Patching
 - [x] Update sunflare textures and curves
 - [x] Add own Scatterer caustics texture
-- [ ] Update ambient occlusion to be darker at night
+- [x] Update ambient occlusion to be darker at night
 - [x] Create City Lights for Verlod
 - [x] Update Parallax Terrain displacement values
 - [x] Add a simple custom TUFX profile (without HDR so that HullcamVDS works)
