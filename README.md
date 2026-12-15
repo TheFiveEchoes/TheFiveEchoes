@@ -45,7 +45,7 @@ _The Five Echoes_ is available via CKAN and installation via CKAN is recommended
 
 **_The Five Echoes_ is compatible with**:
 - [**Parallax Continued**](https://github.com/Gameslinx/Parallax-Continued): _The Five Echoes_ provides its own Parallax Continued textures. Currently terrain & scaled textures are supported, with implementation of custom scatters planned for future updates.
-- [**Scatterer**](https://github.com/LGhassen/Scatterer): StockScattererConfigs is required for the caustics texture, all other configs and textures are provided by _The Five Echoes_.
+- [**Scatterer**](https://github.com/LGhassen/Scatterer): As of 0.5.1 all configs and textures are provided by _The Five Echoes_. StockScattererConfigs is only required for version 0.5.0 .
 - [**TiltEm Continued**](https://github.com/ballisticfox/TiltEm-Continued): Via settings allows for the enabling/disabling of axial tilt and system planes.
 
 **These mods are planned to have compatibilty with _The Five Echoes_ in the future**:
