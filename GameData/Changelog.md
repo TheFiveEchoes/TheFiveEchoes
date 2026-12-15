@@ -4,6 +4,25 @@ This is the changelog for the The Five Echoes Planet Pack. This changelog featur
 change made to The Five Echoes starting on May 21st 2026 (UTC Time Zone), with newer
 versions being at the top.
 
+## Beta 0.5.1 - Prime Patching
+
+Features:
+- Added EVE City Lights to Verlod
+- Added the Biome Map for Yaru (no science defs though yet)
+- Added small VoronoiCraters to Yelern
+- Added a new lake to Verlod
+- Added a very simple TUFX profile (mainly for HullcamVDS as profiles with HDR break it)
+- Added a custom caustics texture, StockScattererConfigs is now no longer required
+
+Changes:
+- Darkened Verlod's rings
+- Adjusted Parallax terrain displacement values
+- Changed orbit line/icon colors to be the same as the color of Rhakuutra's emitted light
+- Updated Scatterer sunflare textures and configs
+
+Bugfixes:
+- Darkened Parallax terrain ambient occlusion maps to prevent excessively bright terrain spots at night
+
 ## Beta 0.5.0 - Backyard Bananza
 
 Features:
