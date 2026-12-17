@@ -1,6 +1,9 @@
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-green)
 ![KSP Version](https://img.shields.io/badge/KSP-1.12.x-blue.svg)
 ![Latest Commit](https://img.shields.io/github/last-commit/TheFiveEchoes/TheFiveEchoes/main.svg)
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads-pre/TheFiveEchoes/TheFiveEchoes/latest/total)
+![GitHub Release](https://img.shields.io/github/v/release/TheFiveEchoes/TheFiveEchoes?include_prereleases)
+
 
 [![Discord](https://github.com/TheFiveEchoes/TheFiveEchoes/blob/main/ImageAssets/Discord.png?raw=true)](https://discord.gg/57w8HjEQyp)
 [![Forum Page](https://github.com/TheFiveEchoes/TheFiveEchoes/blob/main/ImageAssets/ForumPage.png?raw=true)](https://forum.kerbalspaceprogram.com/topic/231940-ksp-112x-the-five-echoes-a-system-replacer-interstellar-planet-pack-beta-1version-05-backyard-bananza/)
