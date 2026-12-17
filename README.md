@@ -1,7 +1,7 @@
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-green)
 ![KSP Version](https://img.shields.io/badge/KSP-1.12.x-blue.svg)
 ![Latest Commit](https://img.shields.io/github/last-commit/TheFiveEchoes/TheFiveEchoes/main.svg)
-![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads-pre/TheFiveEchoes/TheFiveEchoes/latest/total)
+![GitHub Downloads (total)](https://img.shields.io/github/downloads-pre/TheFiveEchoes/TheFiveEchoes/total)
 ![GitHub Release](https://img.shields.io/github/v/release/TheFiveEchoes/TheFiveEchoes?include_prereleases)
 
 
